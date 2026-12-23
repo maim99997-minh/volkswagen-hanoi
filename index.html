@@ -15,13 +15,13 @@
     <div class="top-bar">
         <div class="container top-bar-inner">
             <div class="top-bar-left">
-                <span>📍 Số 68 Võ Chí Công, Quận Tây Hồ, TP. Hà Nội</span>
-                <span>🕒 08:00 - 20:00 (Thứ 2 - Chủ Nhật)</span>
+                <span>📍 <span data-bind-text="showroomAddress">Số 68 Võ Chí Công, Quận Tây Hồ, TP. Hà Nội</span></span>
+                <span>🕒 <span data-bind-text="workingHours">08:00 - 20:00 (Thứ 2 - Chủ Nhật)</span></span>
             </div>
             <div class="top-bar-right">
-                <a href="mailto:maiphamthanh240999@gmail.com">✉ maiphamthanh240999@gmail.com</a>
-                <a href="https://zalo.me/0838602299" target="_blank" rel="noopener">💬 Zalo: 0838.602.299</a>
-                <a href="tel:0838602299" class="top-bar-hotline">☎ Hotline: 0838.602.299</a>
+                <a href="mailto:maiphamthanh240999@gmail.com" data-bind-email data-prefix="✉ ">✉ maiphamthanh240999@gmail.com</a>
+                <a href="https://zalo.me/0838602299" target="_blank" rel="noopener" data-bind-zalo data-prefix="💬 Zalo: ">💬 Zalo: 0838.602.299</a>
+                <a href="tel:0838602299" class="top-bar-hotline" data-bind-phone data-prefix="☎ Hotline: ">☎ Hotline: 0838.602.299</a>
             </div>
         </div>
     </div>
@@ -30,16 +30,18 @@
     <header class="site-header">
         <div class="container header-inner">
             <a href="#trang-chu" class="brand-logo" aria-label="Volkswagen Hà Nội">
-                <svg class="brand-emblem" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="24" cy="24" r="22" fill="#001E50" stroke="#38BDF8" stroke-width="2" />
-                    <circle cx="24" cy="24" r="18" stroke="#FFFFFF" stroke-width="2" />
-                    <path d="M13 13L19.8 29.5L24 20.5L28.2 29.5L35 13" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
-                    <path d="M16.8 11.5L24 25.5L31.2 11.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-                    <path d="M15.5 28.5L21 39.5M32.5 28.5L27 39.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
-                </svg>
+                <span id="brandLogoVisual" style="display:inline-flex;align-items:center;">
+                    <svg class="brand-emblem" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="22" fill="#001E50" stroke="#38BDF8" stroke-width="2" />
+                        <circle cx="24" cy="24" r="18" stroke="#FFFFFF" stroke-width="2" />
+                        <path d="M13 13L19.8 29.5L24 20.5L28.2 29.5L35 13" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M16.8 11.5L24 25.5L31.2 11.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                        <path d="M15.5 28.5L21 39.5M32.5 28.5L27 39.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" />
+                    </svg>
+                </span>
                 <div class="brand-text">
-                    <span class="brand-name">VOLKSWAGEN HÀ NỘI</span>
-                    <span class="brand-sub">Đại Lý Ủy Quyền 4S</span>
+                    <span class="brand-name" data-bind-text="brandName">VOLKSWAGEN HÀ NỘI</span>
+                    <span class="brand-sub" data-bind-text="brandSub">Đại Lý Ủy Quyền 4S</span>
                 </div>
             </a>
 
@@ -58,7 +60,7 @@
             </nav>
 
             <div class="header-actions">
-                <a href="tel:0838602299" class="btn btn-outline btn-sm">☎ 0838.602.299</a>
+                <a href="tel:0838602299" class="btn btn-outline btn-sm" data-bind-phone data-prefix="☎ ">☎ 0838.602.299</a>
                 <button type="button" class="btn btn-danger btn-sm" onclick="openLeadModal('Báo giá lăn bánh')">Nhận báo giá</button>
                 <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Mở menu">☰</button>
             </div>
@@ -72,12 +74,12 @@
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-col">
-                    <h4>Showroom Volkswagen Hà Nội - Đại Lý Ủy Quyền 4S</h4>
-                    <p style="margin-top:0;font-size:0.9rem;">
-                        Đại lý ủy quyền phân phối chính hãng các dòng xe ô tô Volkswagen nhập khẩu chuẩn Đức tại Hà Nội &amp; khu vực miền Bắc. Cam kết giá tốt nhất, giao xe sớm, hỗ trợ trả góp tới 85% và xưởng dịch vụ chuẩn 4S toàn cầu.
+                    <h4 data-bind-text="showroomTitle">Showroom Volkswagen Hà Nội - Đại Lý Ủy Quyền 4S</h4>
+                    <p style="margin-top:0;font-size:0.9rem;" data-bind-text="footerDesc">
+                        Đại lý ủy quyền phân phối chính hãng các dòng xe ô tô Volkswagen nhập khẩu chuẩn Đức. Cam kết giá tốt nhất, giao xe sớm, hỗ trợ trả góp tới 85% và xưởng dịch vụ chuẩn 4S toàn cầu.
                     </p>
-                    <div class="footer-contact-item"><span>📍</span><span><strong>Showroom:</strong> Số 68 Võ Chí Công, Quận Tây Hồ, TP. Hà Nội</span></div>
-                    <div class="footer-contact-item"><span>🔧</span><span><strong>Xưởng dịch vụ:</strong> Xưởng Dịch Vụ Volkswagen 4S, Quận Long Biên, TP. Hà Nội</span></div>
+                    <div class="footer-contact-item"><span>📍</span><span><strong>Showroom:</strong> <span data-bind-text="showroomAddress">Số 68 Võ Chí Công, Quận Tây Hồ, TP. Hà Nội</span></span></div>
+                    <div class="footer-contact-item"><span>🔧</span><span><strong>Xưởng dịch vụ:</strong> <span data-bind-text="serviceAddress">Xưởng Dịch Vụ Volkswagen 4S, Quận Long Biên, TP. Hà Nội</span></span></div>
                 </div>
 
                 <div class="footer-col">
@@ -88,11 +90,11 @@
                 <div class="footer-col">
                     <h4>Tiện Ích Khách Hàng</h4>
                     <ul class="footer-links">
-                        <li><a href="#bang-gia">Bảng giá xe Volkswagen mới nhất</a></li>
+                        <li><a href="#bang-gia">Bảng giá xe mới nhất</a></li>
                         <li><a href="#du-toan">Tính giá lăn bánh &amp; trả góp</a></li>
                         <li><a href="#lai-thu">Đăng ký lái thử tận nhà</a></li>
-                        <li><a href="#tin-tuc">Khuyến mãi &amp; Tin tức Volkswagen</a></li>
-                        <li><a href="#yeu-cau">Danh sách yêu cầu đã gửi</a></li>
+                        <li><a href="#tin-tuc">Khuyến mãi &amp; Tin tức</a></li>
+                        <li><a href="#lien-he">Liên hệ Showroom</a></li>
                     </ul>
                 </div>
 
@@ -100,47 +102,47 @@
                     <h4>Liên Hệ Trực Tiếp 24/7</h4>
                     <div class="footer-contact-item">
                         <span>☎</span>
-                        <div><div>Hotline Kinh Doanh &amp; Báo Giá</div><a href="tel:0838602299" style="color:#FDE047;font-size:1.12rem;font-weight:800;">0838.602.299</a></div>
+                        <div><div>Hotline Kinh Doanh &amp; Báo Giá</div><a href="tel:0838602299" style="color:#FDE047;font-size:1.12rem;font-weight:800;" data-bind-phone data-prefix="">0838.602.299</a></div>
                     </div>
                     <div class="footer-contact-item">
                         <span>💬</span>
-                        <div><div>Tư vấn nhanh qua Zalo</div><a href="https://zalo.me/0838602299" target="_blank" rel="noopener" style="color:#38BDF8;font-weight:700;">zalo.me/0838602299</a></div>
+                        <div><div>Tư vấn nhanh qua Zalo</div><a href="https://zalo.me/0838602299" target="_blank" rel="noopener" style="color:#38BDF8;font-weight:700;" data-bind-zalo data-prefix="Zalo: ">Zalo: 0838.602.299</a></div>
                     </div>
                     <div class="footer-contact-item">
                         <span>✉</span>
-                        <div><div>Email nhận báo giá &amp; hồ sơ</div><a href="mailto:maiphamthanh240999@gmail.com" style="color:#FFFFFF;font-weight:600;word-break:break-all;">maiphamthanh240999@gmail.com</a></div>
+                        <div><div>Email nhận báo giá &amp; hồ sơ</div><a href="mailto:maiphamthanh240999@gmail.com" style="color:#FFFFFF;font-weight:600;word-break:break-all;" data-bind-email data-prefix="">maiphamthanh240999@gmail.com</a></div>
                     </div>
                     <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;">
-                        <a href="tel:0838602299" class="btn btn-danger btn-sm">Gọi ngay</a>
-                        <a href="https://zalo.me/0838602299" target="_blank" rel="noopener" class="btn btn-zalo btn-sm">Chat Zalo</a>
-                        <a href="mailto:maiphamthanh240999@gmail.com" class="btn btn-outline-light btn-sm">Gửi Email</a>
+                        <a href="tel:0838602299" class="btn btn-danger btn-sm" data-bind-phone>Gọi ngay</a>
+                        <a href="https://zalo.me/0838602299" target="_blank" rel="noopener" class="btn btn-zalo btn-sm" data-bind-zalo>Chat Zalo</a>
+                        <a href="mailto:maiphamthanh240999@gmail.com" class="btn btn-outline-light btn-sm" data-bind-email>Gửi Email</a>
                     </div>
                 </div>
             </div>
 
             <div class="footer-bottom">
-                <div>© 2026 Volkswagen Hà Nội — Dự án C# ASP.NET Core MVC &amp; Bản mở nhanh trình duyệt.</div>
-                <div>Hotline: <a href="tel:0838602299" style="color:#FFFFFF;font-weight:700;">0838.602.299</a> | Email: <a href="mailto:maiphamthanh240999@gmail.com" style="color:#FFFFFF;font-weight:700;">maiphamthanh240999@gmail.com</a></div>
+                <div>© 2026 <span data-bind-text="brandName">Volkswagen Hà Nội</span> — Đại lý ủy quyền chính hãng.</div>
+                <div>Hotline: <a href="tel:0838602299" style="color:#FFFFFF;font-weight:700;" data-bind-phone data-prefix="">0838.602.299</a> | Email: <a href="mailto:maiphamthanh240999@gmail.com" style="color:#FFFFFF;font-weight:700;" data-bind-email data-prefix="">maiphamthanh240999@gmail.com</a></div>
             </div>
         </div>
     </footer>
 
     <!-- Floating Contact -->
-    <a href="tel:0838602299" class="floating-hotline" title="Gọi ngay Hotline 0838.602.299">
+    <a href="tel:0838602299" class="floating-hotline" title="Gọi ngay Hotline" data-bind-phone>
         <span class="floating-hotline-icon">☎</span>
-        <span>0838.602.299</span>
+        <span data-bind-text="phoneDisplay">0838.602.299</span>
     </a>
 
     <div class="floating-dock" aria-label="Kênh liên hệ nhanh">
-        <a href="https://zalo.me/0838602299" target="_blank" rel="noopener" class="dock-btn zalo" title="Nhắn Zalo 0838.602.299">Zalo</a>
-        <a href="mailto:maiphamthanh240999@gmail.com" class="dock-btn mail" title="Gửi Email maiphamthanh240999@gmail.com">✉</a>
-        <a href="sms:0838602299" class="dock-btn phone" title="Nhắn tin SMS 0838.602.299">💬</a>
+        <a href="https://zalo.me/0838602299" target="_blank" rel="noopener" class="dock-btn zalo" title="Nhắn Zalo" data-bind-zalo>Zalo</a>
+        <a href="mailto:maiphamthanh240999@gmail.com" class="dock-btn mail" title="Gửi Email" data-bind-email>✉</a>
+        <a href="sms:0838602299" class="dock-btn phone" title="Nhắn tin SMS" data-bind-sms>💬</a>
         <button type="button" class="dock-btn quote" onclick="openLeadModal('Báo giá lăn bánh')" title="Nhận báo giá lăn bánh">₫</button>
     </div>
 
     <div class="mobile-sticky-bar">
-        <a href="tel:0838602299" class="btn btn-danger">☎ 0838.602.299</a>
-        <a href="https://zalo.me/0838602299" target="_blank" rel="noopener" class="btn btn-zalo">💬 Zalo</a>
+        <a href="tel:0838602299" class="btn btn-danger" data-bind-phone data-prefix="☎ ">☎ 0838.602.299</a>
+        <a href="https://zalo.me/0838602299" target="_blank" rel="noopener" class="btn btn-zalo" data-bind-zalo>💬 Zalo</a>
         <button type="button" class="btn btn-primary" onclick="openLeadModal('Báo giá lăn bánh')">Nhận báo giá</button>
     </div>
 
@@ -150,7 +152,7 @@
             <div class="modal-header">
                 <div>
                     <h3 id="quoteModalTitle">Nhận Báo Giá Lăn Bánh &amp; Ưu Đãi Tốt Nhất</h3>
-                    <div style="font-size:0.82rem;opacity:0.9;margin-top:4px;">Hỗ trợ trực tiếp: <strong>0838.602.299</strong> • <strong>maiphamthanh240999@gmail.com</strong></div>
+                    <div style="font-size:0.82rem;opacity:0.9;margin-top:4px;">Hỗ trợ trực tiếp: <strong data-bind-text="phoneDisplay">0838.602.299</strong> • <strong data-bind-text="email">maiphamthanh240999@gmail.com</strong></div>
                 </div>
                 <button type="button" class="modal-close" onclick="closeLeadModal()">×</button>
             </div>
@@ -169,9 +171,9 @@
                     </div>
                     <button type="submit" class="btn btn-danger btn-lg" style="width:100%;">Gửi Yêu Cầu Nhận Báo Giá Ngay</button>
                     <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding-top:14px;border-top:1px solid #E2E8F0;">
-                        <a href="tel:0838602299" class="btn btn-outline btn-sm">☎ Gọi 0838.602.299</a>
-                        <a href="https://zalo.me/0838602299" target="_blank" rel="noopener" class="btn btn-zalo btn-sm">💬 Zalo 0838.602.299</a>
-                        <a href="mailto:maiphamthanh240999@gmail.com" class="btn btn-outline btn-sm">✉ Email trực tiếp</a>
+                        <a href="tel:0838602299" class="btn btn-outline btn-sm" data-bind-phone data-prefix="☎ Gọi ">☎ Gọi 0838.602.299</a>
+                        <a href="https://zalo.me/0838602299" target="_blank" rel="noopener" class="btn btn-zalo btn-sm" data-bind-zalo data-prefix="💬 Zalo ">💬 Zalo 0838.602.299</a>
+                        <a href="mailto:maiphamthanh240999@gmail.com" class="btn btn-outline btn-sm" data-bind-email>✉ Email trực tiếp</a>
                     </div>
                     <div class="form-feedback"></div>
                 </form>
@@ -179,6 +181,9 @@
         </div>
     </div>
 
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./wwwroot/js/supabase-config.js"></script>
+    <script src="./wwwroot/js/data-store.js"></script>
     <script src="./wwwroot/js/standalone.js"></script>
 </body>
 </html>
